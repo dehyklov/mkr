@@ -1,0 +1,9 @@
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+---------------------
+Chars: 38
+Chars: 37
+---------------------
+Words: 1
+Words: 1
+---------------------
